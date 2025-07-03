@@ -18,3 +18,16 @@ _Virtualization is process of creating virtual instances of computing resources,
 
 
 
+_docker container run -d --name nginx-1 -p 80:80 nginx_
+_docker container ls _
+_docker swarm init --advertise-addr=192.168.0.13_
+
+
+_docker swarm join --token_
+_SWMTKN-1-621hdy7u66x8ls8nnvq45ce7hv665sdntyr5mhv6psw7tb2tt-626ezmw64lrg04hr67cgoqjk0 192.168.0.13:2377_
+
+_ssh-keygen_
+
+
+
+
