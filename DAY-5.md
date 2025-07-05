@@ -1,5 +1,5 @@
 
-_Go to docker hub & login _
+**docker hub & login** 
 
 _docker pull hello-world_
 _docker images_
