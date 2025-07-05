@@ -28,6 +28,34 @@ _SWMTKN-1-621hdy7u66x8ls8nnvq45ce7hv665sdntyr5mhv6psw7tb2tt-626ezmw64lrg04hr67cg
 
 _ssh-keygen_
 
+_**After creating Swarm:**_
+
+docker network create --driver overlay vote 
+
+docker network ls
+
+docker node ls
+
+docker service create --network vote --name voteapp --replicas 6 -p 8080:80 docker/example-voting-app-vote
+
+
+docker service ls 
+
+docker service ps voteapp 
+
+
+
+docker run --name supergrok -d jpetazzo/supergrok 
+
+
+docker logs supergrok
+
+
+
+docker service create --name redis --network vote redis 
+
+docker service ls
+
 
 
 
