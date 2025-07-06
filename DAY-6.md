@@ -90,3 +90,92 @@ git stash pop
 23. Tags a version release (useful in production).
 git tag v1.0
 
+
+**Example Flow to Upload Your Webpage to GitHub**
+
+cd your-project-folder
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/username/repo-name.git
+git branch -M main
+git push -u origin main
+GitHub Container Registry (GHCR) using GitHub
+Actions
+Docker file:
+FROM python:3.9-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install -r requirements.txt
+COPY . .
+EXPOSE 5000
+CMD ["python", "app.py"]
+
+**app.py**
+
+from flask import Flask, jsonify
+import datetime
+import random
+app = Flask(name)
+@app.route("/")
+def home():
+return "
+
+
+**🚀DevOps Dashboard API**
+Try /status to see CI/CD pipeline info.
+@app.route("/status")
+def status():
+stages = ["Build", "Test", "Deploy"]
+results = ["Success", "Failed", "Running", "Queued"]
+if name == "main":
+app.run(host="0.0.0.0", port=5000)
+requirements.txt
+Flask==2.3.2
+.github/workflows/docker-buid.yml
+pipeline_data = {
+ "pipeline_id": random.randint(1000, 9999),
+ "project": "DevOps-Demo",
+ "status": random.choice(results),
+ "last_run": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+ "stages": {
+ stage: random.choice(results) for stage in stages
+ }
+}
+return jsonify(pipeline_data)
+name: Docker CI/CD
+on:
+push:
+branches: [main] # Triggers when pushing to the main branch
+jobs:
+build-and-push:
+runs-on: ubuntu-latest
+Save Docker name and password in Secrets
+Secret Name Value
+DOCKER_USERNAME uname
+DOCKER_PASSWORD (your Docker password or token)
+steps:
+- name: Checkout source code
+ uses: actions/checkout@v3
+- name: Set up Docker Buildx
+ uses: docker/setup-buildx-action@v3
+- name: Log in to Docker Hub
+ uses: docker/login-action@v3
+ with:
+ username: ${{ secrets.DOCKER_USERNAME }} # -> tenet00
+ password: ${{ secrets.DOCKER_PASSWORD }} # -> DOCKER?/TENET^NOTREALLY (as
+secret)
+- name: Build and push Docker image
+ uses: docker/build-push-action@v5
+ with:
+ context: .
+ push: true
+ tags: tenet00/testforactions:latest
+Hosting :
+https://railway.app
+https://render.com
+
+
+
+
+
