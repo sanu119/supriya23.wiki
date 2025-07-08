@@ -13,6 +13,8 @@ Go to home page add new REPOSITORY called"Codeql"
 enter the code into it
 And create 2 file in it 
 1--
+2--
+3--
 ![Screenshot (6)](https://github.com/user-attachments/assets/416633ca-c315-4aaf-8c13-de551adef1df)
 
 
