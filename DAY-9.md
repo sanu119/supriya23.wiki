@@ -11,6 +11,7 @@ click t add file add 3 files
 
 Go to home page add new REPOSITORY called"Codeql"
 enter the code into it
-And crete 2 file in it 
+And create 2 file in it 
 1--
+![Screenshot (5)](https://github.com/user-attachments/assets/be494c82-7c27-4d43-bfe1-81fe3588f0d0)
 
