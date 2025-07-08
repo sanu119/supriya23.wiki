@@ -5,4 +5,4 @@ click t add file add 3 files
 2--index.html
 3--requirements.txt
 
-![Screenshot (3)](https://github.com/user-attachments/assets/81de219f-bcad-43b4-8a04-9a34071ca7d3)
+![Screenshot (6)](https://github.com/user-attachments/assets/203e957d-c3e0-4013-8b83-fc9f75a33bde)
