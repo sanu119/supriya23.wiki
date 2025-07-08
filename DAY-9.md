@@ -13,5 +13,7 @@ Go to home page add new REPOSITORY called"Codeql"
 enter the code into it
 And create 2 file in it 
 1--
-![Screenshot (5)](https://github.com/user-attachments/assets/be494c82-7c27-4d43-bfe1-81fe3588f0d0)
+![Screenshot (6)](https://github.com/user-attachments/assets/416633ca-c315-4aaf-8c13-de551adef1df)
+
+
 
